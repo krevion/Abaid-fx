@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Dashboard | Abaid FX</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+  <nav class="navbar" aria-label="Primary navigation">
+    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 38 17 12l7 15 7-21 11 32" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ABAID<span>FX</span></span></a>
+  </nav>
+  <main class="admin-shell">
+    <section class="admin-login" id="adminLogin">
+      <div class="eyebrow"><span></span> Owner access</div>
+      <h1>Dashboard</h1>
+      <form id="loginForm" novalidate>
+        <div class="field"><label for="adminPassword">Owner password</label><input id="adminPassword" type="password" autocomplete="current-password" required placeholder="Enter password"><span class="field-error" id="loginError"></span></div>
+        <button class="button button-primary" type="submit">Open Dashboard</button>
+      </form>
+    </section>
+    <section class="admin-dashboard" id="adminDashboard">
+      <div class="admin-header"><div><div class="eyebrow"><span></span> Abaid FX</div><h1>Owner Dashboard</h1></div><button class="button button-outline" id="logoutButton" type="button">Sign Out</button></div>
+      <div class="admin-metrics">
+        <article class="admin-metric"><strong id="metricEvents">0</strong><span>Upcoming events</span></article>
+        <article class="admin-metric"><strong id="metricReservations">0</strong><span>Total reservations</span></article>
+        <article class="admin-metric"><strong id="metricSeats">0</strong><span>Seats taken</span></article>
+      </div>
+      <div class="admin-grid">
+        <aside class="admin-panel">
+          <h2>Add an event</h2>
+          <form class="admin-form" id="eventForm">
+            <div class="field"><label for="eventTitle">Event title</label><input id="eventTitle" name="title" required placeholder="Nairobi Trading Workshop"></div>
+            <div class="field"><label for="eventCategory">Category</label><input id="eventCategory" name="category" required placeholder="Live Trading"></div>
+            <div class="field"><label for="eventDate">Date</label><input id="eventDate" name="date" type="date" required></div>
+            <div class="field"><label for="eventTime">Time (Kenya)</label><input id="eventTime" name="time" required placeholder="6:30 PM EAT"></div>
+            <div class="field"><label for="eventLocation">Location</label><input id="eventLocation" name="location" required placeholder="Nairobi, Kenya"></div>
+            <div class="field"><label for="eventCapacity">Capacity</label><input id="eventCapacity" name="capacity" type="number" min="1" required value="50"></div>
+            <div class="field"><label for="eventImage">Poster URL (optional)</label><input id="eventImage" name="image_url" type="url" placeholder="https://images.unsplash.com/..."></div>
+            <button class="button button-primary" type="submit">Publish Event</button>
+          </form>
+        </aside>
+        <section class="admin-panel">
+          <h2>Reservations</h2>
+          <div class="admin-actions" style="padding:12px 16px 0"><button class="button button-outline" id="exportCsv" type="button">Export CSV</button><button class="button button-outline" id="refreshReservations" type="button">Refresh</button></div>
+          <div class="table-wrap" id="reservationTable"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

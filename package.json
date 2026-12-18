@@ -1,0 +1,12 @@
+{
+  "name": "abaid-fx-events",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Abaid FX event and reservation website",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

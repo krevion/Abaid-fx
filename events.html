@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0A0A0B">
+  <title>Events | Abaid FX</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3a3 3 0 0 0 0 6v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1a3 3 0 0 0 0-6V7Z"/><path d="M14 8v2M14 12v2M14 16v.01"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.45L3 20l1.1-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M21 4 3.8 11.1c-1.2.5-1.2.9-.2 1.2l4.4 1.4 1.7 5.2c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2-1.9 4.1 3c.8.4 1.3.2 1.5-.7L22 5.7c.3-1.1-.4-1.6-1-1.7Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16.5 9"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 4.2 2.7 17.5A2 2 0 0 0 4.4 20h15.2a2 2 0 0 0 1.7-2.5L13.7 4.2a2 2 0 0 0-3.4 0Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <nav class="navbar" aria-label="Primary navigation">
+    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 38 17 12l7 15 7-21 11 32" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ABAID<span>FX</span></span></a>
+    <div class="nav-links"><a href="events.html">Events</a><a href="about.html">About</a><a href="experience.html">Experience</a></div>
+    <a class="nav-cta" href="#eventsGrid">Reserve a Seat <svg><use href="#i-arrow"/></svg></a>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true"><button class="mobile-close" type="button" aria-label="Close menu"><svg><use href="#i-close"/></svg></button><a href="events.html">Events</a><a href="about.html">About</a><a href="experience.html">Experience</a></div>
+  <main>
+    <header class="page-hero" style="--page-hero:url('https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&amp;fit=crop&amp;w=1800&amp;q=78')">
+      <div class="page-hero-inner reveal"><div class="eyebrow"><span></span> Upcoming sessions</div><h1>Choose your<br><em>next edge.</em></h1></div>
+    </header>
+    <section class="section events-page">
+      <div class="section-heading reveal"><div><div class="eyebrow"><span></span> Live calendar</div><h2>Upcoming<br><em>events.</em></h2></div><p>Intimate, high-impact sessions built around real market understanding.</p></div>
+      <div class="events-grid" id="eventsGrid" aria-live="polite"><div class="event-skeleton"></div><div class="event-skeleton"></div><div class="event-skeleton"></div></div>
+    </section>
+  </main>
+  <footer><div class="footer-brand"><a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 38 17 12l7 15 7-21 11 32" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ABAID<span>FX</span></span></a><p>Clarity. Discipline. Consistency.</p></div><div class="footer-links"><a href="events.html">Events</a><a href="about.html">About</a><a href="experience.html">Experience</a><a href="admin.html">Owner</a></div><div class="footer-social"><a href="https://wa.me/254702810022" aria-label="WhatsApp"><svg><use href="#i-whatsapp"/></svg></a><a href="#" aria-label="Telegram"><svg><use href="#i-telegram"/></svg></a><a href="#" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a></div><div class="footer-bottom"><span>© <span id="year"></span> Abaid FX</span><span>Photos from Unsplash</span></div></footer>
+  <a class="floating-whatsapp" href="https://wa.me/254702810022" aria-label="Contact Abaid FX on WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+  <dialog class="reservation-modal" id="reservationModal" aria-labelledby="modalTitle"><button class="modal-close" type="button" aria-label="Close reservation"><svg><use href="#i-close"/></svg></button><div class="modal-summary" id="modalSummary"></div><div class="modal-body" id="modalBody"><h2 id="modalTitle">Reserve your seat</h2><p class="modal-intro">Complete the form and we’ll send your reservation details.</p><form id="reservationForm" novalidate><input type="hidden" name="eventId" id="eventId"><div class="field"><label for="fullName">Full name</label><input id="fullName" name="name" autocomplete="name" required placeholder="Your name"><span class="field-error"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"><span class="field-error"></span></div><div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="0702810022"><span class="field-error"></span></div><button class="button button-primary submit-button" type="submit"><span>Confirm Reservation</span><svg><use href="#i-arrow"/></svg><span class="spinner"></span></button></form></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
